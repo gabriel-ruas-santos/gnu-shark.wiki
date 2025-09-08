@@ -27,7 +27,7 @@ pyinstaller -n gnushark -F --add-data "icons:icons" gnu_shark.py
 
 ## Quick run
 ```bash
-./gnu_shark.py
+./gnushark.py
 # shortcuts: Ctrl+Q (quit), F1 (About)
 ```
 
