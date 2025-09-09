@@ -16,7 +16,7 @@ python3 gnu_shark.py
 ## Packaging with PyInstaller
 The code supports frozen execution (`sys._MEIPASS`). Example:
 ```bash
-pyinstaller -n gnushark -F --add-data "icons:icons" gnu-shark.py
+pyinstaller -n gnushark -F --add-data "icons:icons" gnushark.py
 ```
 > Adjust `--add-data` to your project structure (icons and UI assets).
 
