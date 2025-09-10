@@ -17,8 +17,8 @@
 - (Optional) AUR helpers: `paru`, `yay`
 - (Optional) `expect` (to automate `pacman/pamac` prompts)
 
-### Packages by distro (examples)
-**Arch/Manjaro**  
+### Packages
+  
 ```bash
 sudo pacman -S --needed python python-gobject gtk3 polkit flatpak bash coreutils grep sed
 ```
