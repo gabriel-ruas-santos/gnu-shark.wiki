@@ -13,23 +13,8 @@
 - (Optional) AUR helpers: `paru`, `yay`
 - (Optional) `expect` (to automate `pacman/pamac` prompts)
 
-### Packages by distro (examples)
-**Arch/Manjaro**  
+### Packages  
 ```bash
-sudo pacman -S --needed python python-gobject gtk3 polkit flatpak bash coreutils grep sed
-```
-**Debian/Ubuntu**  
-```bash
-sudo apt update
-sudo apt install -y python3 python3-gi gir1.2-gtk-3.0 policykit-1 flatpak   bash coreutils grep sed
-```
-**Fedora**  
-```bash
-sudo dnf install -y python3 python3-gobject gtk3 polkit flatpak   bash coreutils grep sed
-```
-
-> Tip: Avoid installing `PyGObject` via `pip` on Linux — prefer your distro packages.
-
 ---
 
 ## Option A — Run from source
