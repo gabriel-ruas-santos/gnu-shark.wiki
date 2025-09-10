@@ -1,4 +1,4 @@
-# Home
+
 
 > **GNU/Shark** — A simple GTK UI to install drivers, performance tweaks, and gaming tools for Arch Linux and derivatives.
 
