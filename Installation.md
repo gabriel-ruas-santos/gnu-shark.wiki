@@ -2,6 +2,10 @@
 
 [[Home]]
 
+# GNU/Shark — Installation
+
+> Updated based on the app files (`gnushark-1.0.0`).
+
 ## Overview
 **GNU/Shark** is a GTK UI that makes it easier to install drivers, optimizations, and gaming utilities on Linux. The app uses **polkit** for privileged actions (via `pkexec`) and integrates sources such as official repositories, **Flatpak**, and (optionally) AUR helpers.
 
@@ -13,8 +17,12 @@
 - (Optional) AUR helpers: `paru`, `yay`
 - (Optional) `expect` (to automate `pacman/pamac` prompts)
 
-### Packages  
+### Packages by distro (examples)
+**Arch/Manjaro**  
 ```bash
+sudo pacman -S --needed python python-gobject gtk3 polkit flatpak bash coreutils grep sed
+```
+
 ---
 
 ## Option A — Run from source
